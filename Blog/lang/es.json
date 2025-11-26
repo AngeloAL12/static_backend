@@ -1,0 +1,19 @@
+{
+  "titulo_pagina": "Bienvenido a mi sitio",
+  "nav_inicio": "Inicio",
+  "nav_blog": "Blog",
+  "nav_sugerencias": "Sugerencias",
+  "presentacion_texto": "¡Hola, internet! Soy Seb, estudiante de Sistemas Computacionales...",
+  "titulo_ultimos_posts": "Últimos posts",
+  "titulo_destacados": "Posts destacados",
+  "titulo_favoritos": "Favoritos del creador",
+  "titulo_categorias": "Categorías",
+  "placeholder_buscador": "Buscar...",
+  "titulo_bio": "Sobre mí",
+  "bio_texto": "Seb | Casi ingeniero en sistemas | Fan del caos funcional.",
+  "titulo_sugerencias": "¿Tienes una idea?",
+  "placeholder_sugerencia": "Escribe tu sugerencia...",
+  "boton_enviar": "Enviar",
+  "info_extra_con_visitas": "Este sitio ha sido visitado {count} veces. Última actualización: 25/11/2025.",
+  "footer_texto": "Todos los derechos reservados - Seb 2025"
+}

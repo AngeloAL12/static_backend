@@ -1,0 +1,19 @@
+{
+  "titulo_pagina": "Welcome to my site",
+  "nav_inicio": "Home",
+  "nav_blog": "Blog",
+  "nav_sugerencias": "Suggestions",
+  "presentacion_texto": "Hello, internet! I'm Seb, a Computer Systems student...",
+  "titulo_ultimos_posts": "Latest posts",
+  "titulo_destacados": "Featured posts",
+  "titulo_favoritos": "Creator's favorites",
+  "titulo_categorias": "Categories",
+  "placeholder_buscador": "Search...",
+  "titulo_bio": "About me",
+  "bio_texto": "Seb | Almost a systems engineer | Fan of functional chaos.",
+  "titulo_sugerencias": "Got an idea?",
+  "placeholder_sugerencia": "Write your suggestion...",
+  "boton_enviar": "Send",
+  "info_extra_con_visitas": "This site has been visited {count} times. Last update: 11/15/2025.",
+  "footer_texto": "All rights reserved - Seb 2025"
+}
