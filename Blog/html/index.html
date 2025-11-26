@@ -7,69 +7,87 @@
   <link rel="stylesheet" href="../css/style.css">
   <title>Mi Blog</title>
 
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
   <!-- Tabletop.js para Google Sheets -->
   <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 </head>
 
 <body>
-  <nav>
-    <a href="index.html" class="menu-item" data-i18n="nav_inicio">Inicio</a>
-    <a href="#posts" class="menu-item" data-i18n="nav_blog">Blog</a>
-    <a href="#sugerencias" class="menu-item" data-i18n="nav_sugerencias">Sugerencias</a>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">Seb's Blog</a>
+      <div class="nav-links">
+        <a href="index.html" class="menu-item" data-i18n="nav_inicio">Inicio</a>
+        <a href="#posts" class="menu-item" data-i18n="nav_blog">Blog</a>
+        <a href="#sugerencias" class="menu-item" data-i18n="nav_sugerencias">Sugerencias</a>
+      </div>
+    </div>
   </nav>
 
-  <section id="presentacion">
-    <p data-i18n="presentacion_texto">¡Hola, internet! Soy Seb, estudiante de Sistemas Computacionales...</p>
-  </section>
+  <main class="container">
+    <section id="presentacion" class="hero">
+      <h1 class="hero-title">Bienvenido</h1>
+      <p data-i18n="presentacion_texto" class="hero-text">¡Hola, internet! Soy Seb, estudiante de Sistemas
+        Computacionales...</p>
+    </section>
 
-  <section id="ultimos-posts">
-    <h2 data-i18n="titulo_ultimos_posts">Últimos posts</h2>
-    <input type="text" id="buscador" placeholder="Buscar..." data-i18n-placeholder="placeholder_buscador" />
-    <div id="blog"></div>
-  </section>
+    <section id="ultimos-posts" class="section-posts">
+      <div class="section-header">
+        <h2 data-i18n="titulo_ultimos_posts">Últimos posts</h2>
+        <input type="text" id="buscador" class="search-input" placeholder="Buscar..."
+          data-i18n-placeholder="placeholder_buscador" />
+      </div>
+      <div id="blog" class="posts-grid"></div>
+    </section>
 
-  <section id="posts-destacados">
-    <h2 data-i18n="titulo_destacados">Posts destacados</h2>
-    <div id="destacados"></div>
-  </section>
+    <section id="posts-destacados" class="section-destacados">
+      <h2 data-i18n="titulo_destacados">Posts destacados</h2>
+      <div id="destacados" class="posts-grid"></div>
+    </section>
 
-  <section id="favoritos">
-    <h2 data-i18n="titulo_favoritos">Favoritos del creador</h2>
-    <div id="favoritos-contenido"></div>
-  </section>
+    <section id="favoritos" class="section-favoritos">
+      <h2 data-i18n="titulo_favoritos">Favoritos del creador</h2>
+      <div id="favoritos-contenido" class="posts-grid"></div>
+    </section>
 
-  <section id="categorias">
-    <h2 data-i18n="titulo_categorias">Categorías</h2>
-    <!-- Etiquetas se insertan aquí -->
-  </section>
+    <section id="categorias" class="section-categorias">
+      <h2 data-i18n="titulo_categorias">Categorías</h2>
+      <!-- Etiquetas se insertan aquí -->
+    </section>
 
-  <aside id="mini-bio">
-    <h2 data-i18n="titulo_bio">Sobre mí</h2>
-    <p data-i18n="bio_texto">Seb | Casi ingeniero en sistemas | Fan del caos funcional.</p>
-  </aside>
+    <aside id="mini-bio" class="bio-card">
+      <h2 data-i18n="titulo_bio">Sobre mí</h2>
+      <p data-i18n="bio_texto">Seb | Casi ingeniero en sistemas | Fan del caos funcional.</p>
+    </aside>
 
-  <section id="sugerencias">
-    <h2 data-i18n="titulo_sugerencias">¿Tienes una idea?</h2>
-    <form id="form-sugerencia">
-      <textarea id="input-sugerencia" placeholder="Escribe tu sugerencia..."
-        data-i18n-placeholder="placeholder_sugerencia"></textarea>
-      <button type="submit" data-i18n="boton_enviar">Enviar</button>
-    </form>
-    <div id="mensaje-sugerencia"></div>
+    <section id="sugerencias" class="section-sugerencias">
+      <h2 data-i18n="titulo_sugerencias">¿Tienes una idea?</h2>
+      <form id="form-sugerencia" class="suggestion-form">
+        <textarea id="input-sugerencia" class="form-input" placeholder="Escribe tu sugerencia..."
+          data-i18n-placeholder="placeholder_sugerencia"></textarea>
+        <button type="submit" class="btn-primary" data-i18n="boton_enviar">Enviar</button>
+      </form>
+      <div id="mensaje-sugerencia" class="form-message"></div>
+    </section>
 
-  </section>
-  <section id="info-extra">
-    <p id="contador-visitas" data-i18n="info_extra_con_visitas">Cargando visitas...</p>
-  </section>
+    <section id="info-extra" class="footer-info">
+      <p id="contador-visitas" data-i18n="info_extra_con_visitas">Cargando visitas...</p>
+    </section>
+  </main>
 
-  <footer>
+  <footer class="main-footer">
     <p data-i18n="footer_texto">Todos los derechos reservados - Seb 2025</p>
+    <div class="lang-selector">
+      <select onchange="cambiarIdioma(this.value)">
+        <option value="es">Español</option>
+        <option value="en">English</option>
+      </select>
+    </div>
   </footer>
-
-  <select onchange="cambiarIdioma(this.value)">
-    <option value="es">Español</option>
-    <option value="en">English</option>
-  </select>
 
   <script src="../js/script.js"></script>
 

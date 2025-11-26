@@ -91,11 +91,15 @@ function mostrarPosts() {
     const fecha = post.fecha || '';
 
     contenedor.innerHTML += `
-      <article>
-        <h3><a href="post.html?id=${post.id}">${titulo}</a></h3>
-        ${imagen ? `<img src="${imagen}" style="max-width:300px;" alt=${titulo}>` : ''}
-        <p>${resumen}</p>
-        <small>${fecha}</small>
+      <article class="post-card">
+        ${imagen ? `<img src="${imagen}" class="post-image" alt="${titulo}">` : ''}
+        <div class="post-content">
+          <h3 class="post-title"><a href="post.html?id=${post.id}">${titulo}</a></h3>
+          <p class="post-excerpt">${resumen}</p>
+          <div class="post-meta">
+            <small>${fecha}</small>
+          </div>
+        </div>
       </article>
     `;
   });
@@ -119,10 +123,16 @@ function mostrarPostDetalle() {
   const fecha = post.fecha || '';
 
   contenedor.innerHTML = `
-    <h1>${titulo}</h1>
-    ${imagen ? `<img src="${imagen}" style="max-width:600px;" alt=${titulo}>` : ''}
-    <p><em>${fecha}</em></p>
-    <div>${contenido}</div>
+    <article class="post-detail">
+      <h1 class="hero-title">${titulo}</h1>
+      ${imagen ? `<img src="${imagen}" class="post-image-large" alt="${titulo}" style="width:100%; max-height:400px; object-fit:cover; border-radius:var(--radius-lg); margin-bottom:var(--spacing-md);">` : ''}
+      <div class="post-meta" style="margin-bottom:var(--spacing-lg);">
+        <small>${fecha}</small>
+      </div>
+      <div class="post-body" style="font-size:1.1rem; line-height:1.8;">
+        ${contenido}
+      </div>
+    </article>
   `;
 }
 
